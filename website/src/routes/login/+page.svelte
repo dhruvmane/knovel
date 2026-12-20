@@ -1,6 +1,9 @@
 <script lang="ts">
   import Icon from "@iconify/svelte";
   import { authClient } from "#lib/modules/auth-client.ts";
+  import KnovelWordmark from "#lib/assets/images/knovel/logo.svg"
+  
+  
   let loadingProvider = $state<"google" | "discord" | null>(null);
   async function providerAuth(provider: "google" | "discord") {
     loadingProvider = provider;
@@ -47,7 +50,7 @@
 
 <div class="flex flex-col mx-auto">
   <div class="flex flex-col my-15">
-    <p class="text-[12px]">Original Writers' Office</p>
+    <div class="w-12"><img src={KnovelWordmark} alt="knovel"></div>
     <h1 class="font-title text-5xl">Login</h1>
   </div>
 
