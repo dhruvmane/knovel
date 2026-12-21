@@ -99,7 +99,7 @@
                 </DropdownMenu.Item>
                 <DropdownMenu.Item
                     onSelect={logOut}
-                    class="gap-1.5 text-[12px] cursor-pointer hover:text-red-500 focus:text-red-500"
+                    class="gap-1.5 text-[12px] data-[highlighted]:bg-transparent cursor-pointer hover:text-red-500 focus:text-red-500"
                 >
                     <Icon class="text-[13px]" icon="material-symbols:logout-rounded" /> Log Out
                 </DropdownMenu.Item>
