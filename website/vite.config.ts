@@ -16,5 +16,7 @@ export default defineConfig({
 			},
 			adapter: adapter()
 		})
-	]
+  ],
+  optimizeDeps: { exclude: ['better-auth'] },
+	ssr: { noExternal: ['better-auth'] }
 });
